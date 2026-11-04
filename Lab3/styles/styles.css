@@ -1,0 +1,27 @@
+h1 {
+    color: red;
+    text-align: center;
+}
+
+h2 {
+    color: green;
+}
+
+img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%;
+}
+
+ol {
+    background-color: #159635;
+}
+
+#ram {
+    color: rgb(7, 127, 143);
+}
+
+ul {
+    background-color: #158d96;
+}
